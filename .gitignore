@@ -1,3 +1,37 @@
-.idea/
+# Compiled class files
+*.class
 out/
+bin/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
 *.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Visual Studio Code
+.vscode/
+
+# Operating System Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary & Log files
+*.log
+*.tmp
+*.bak
+
+# Exported test artifacts (keep data/students.txt tracked)
+data/students_export.csv
+data/student_audit_report.txt

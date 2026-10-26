@@ -1,0 +1,6 @@
+101,Aarav Sharma,20,Computer Science,3.85,aarav.sharma@example.edu
+102,Diya Patel,21,Data Science,3.92,diya.patel@example.edu
+103,Rohan Verma,22,Mechanical Engineering,3.4,rohan.verma@example.edu
+104,Ananya Iyer,19,Information Technology,3.78,ananya.iyer@example.edu
+105,Kabir Mehta,20,Business Administration,3.6,kabir.mehta@example.edu
+106,Sara Khan,21,Computer Science,3.95,sara.khan@example.edu
